@@ -5605,3 +5605,5 @@ else:
 
 # Small footer shown on every screen
 st.markdown("<div style='text-align:center;font-size:0.7rem;opacity:0.6;margin-top:2rem;'>Educational project, not a medical device.</div>", unsafe_allow_html=True)
+
+st.markdown("""<style>.stApp::before{content:"";position:fixed;top:0;left:0;right:0;bottom:0;z-index:999990;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='220'><text x='20' y='130' transform='rotate(-24 180 110)' font-family='Arial,sans-serif' font-size='17' font-weight='700' fill='%23808080' fill-opacity='0.15'>Pooja J %C2%B7 jpoojaj.github.io</text></svg>")}</style>""", unsafe_allow_html=True)
